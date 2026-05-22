@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Grow Hair Co. | Nourish. Strengthen. Grow.</title>
+<meta name="description" content="She Grow Hair Co. crafts clean, botanical hair care for women who want real results. Sulfate-free shampoos, deep conditioners, and intensive scalp repair oil. Nourish. Strengthen. Grow.">
+<meta name="keywords" content="natural hair care, alopecia support, moisturizing shampoo, biotin conditioner, scalp repair oil, Black hair care, clean beauty, sulfate free shampoo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #F5EFE0;
+    --cream-dark: #EDE4CC;
+    --parchment: #F9F4E8;
+    --bark: #3B2A1A;
+    --bark-light: #5C3D22;
+    --moss: #2A3D2A;
+    --moss-mid: #3D5C30;
+    --moss-light: #6B8C4E;
+    --gold: #B8860B;
+    --gold-light: #D4A843;
+    --gold-pale: #F0D98A;
+    --terracotta: #8B4513;
+    --rust: #A0522D;
+    --warm-white: #FDFAF3;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'DM Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { background: var(--parchment); color: var(--bark); font-family: var(--font-body); font-size: 18px; line-height: 1.7; overflow-x: hidden; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(249,244,232,0.96); backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(184,134,11,0.2);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+  }
+  .nav-logo { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--moss); letter-spacing: 0.04em; text-decoration: none; }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bark); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cart { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; background: var(--moss); color: var(--cream); padding: 0.5rem 1.2rem; border-radius: 2px; text-decoration: none; transition: background 0.2s; }
+  .nav-cart:hover { background: var(--moss-mid); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh; padding-top: 70px;
+    background: var(--cream);
+    display: grid; grid-template-columns: 1fr 1fr;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23B8860B' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .hero-text {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 5rem 4rem 5rem 6rem; position: relative; z-index: 1;
+  }
+  .hero-eyebrow { font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.8rem; }
+  .hero-eyebrow::before { content: ''; display: inline-block; width: 32px; height: 1px; background: var(--gold); }
+  .hero h1 { font-family: var(--font-display); font-size: clamp(3rem, 5.5vw, 5.2rem); font-weight: 700; line-height: 1.05; color: var(--moss); margin-bottom: 0.3rem; }
+  .hero h1 em { font-style: italic; color: var(--gold); display: block; }
+  .hero-sub { font-family: var(--font-body); font-size: 1.2rem; font-weight: 300; color: var(--bark-light); margin: 1.5rem 0 2.5rem; max-width: 420px; line-height: 1.8; }
+  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; background: var(--moss); color: var(--cream); padding: 0.9rem 2rem; border: none; border-radius: 2px; cursor: pointer; text-decoration: none; transition: background 0.25s, transform 0.2s; }
+  .btn-primary:hover { background: var(--moss-mid); transform: translateY(-1px); }
+  .btn-outline { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; background: transparent; color: var(--bark); padding: 0.9rem 2rem; border: 1px solid var(--bark-light); border-radius: 2px; cursor: pointer; text-decoration: none; transition: all 0.25s; }
+  .btn-outline:hover { background: var(--bark); color: var(--cream); }
+  .hero-trust { margin-top: 3rem; display: flex; gap: 2rem; }
+  .trust-item { font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bark-light); display: flex; align-items: center; gap: 0.4rem; }
+  .trust-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+  .hero-visual {
+    position: relative; overflow: hidden;
+    background: linear-gradient(135deg, var(--moss) 0%, var(--moss-mid) 50%, var(--bark-light) 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-visual-inner { text-align: center; color: var(--cream); padding: 3rem; }
+  .hero-brand-mark { font-family: var(--font-display); font-size: 5rem; font-weight: 700; line-height: 1; color: rgba(240,217,138,0.15); letter-spacing: -0.02em; margin-bottom: 2rem; }
+  .hero-product-stack { display: flex; flex-direction: column; gap: 1rem; }
+  .hero-product-card { background: rgba(249,244,232,0.08); border: 1px solid rgba(212,168,67,0.3); border-radius: 4px; padding: 1rem 1.5rem; text-align: left; backdrop-filter: blur(4px); }
+  .hero-product-card h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--gold-pale); margin-bottom: 0.2rem; }
+  .hero-product-card p { font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.06em; color: rgba(245,239,224,0.7); text-transform: uppercase; }
+
+  /* ── MARQUEE ── */
+  .marquee-bar { background: var(--moss); padding: 0.8rem 0; overflow: hidden; position: relative; }
+  .marquee-track { display: flex; gap: 0; white-space: nowrap; animation: marquee 28s linear infinite; }
+  .marquee-item { font-family: var(--font-sans); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-pale); padding: 0 2.5rem; display: flex; align-items: center; gap: 0.6rem; flex-shrink: 0; }
+  .marquee-sep { color: rgba(212,168,67,0.5); }
+  @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  /* ── ABOUT STRIP ── */
+  .about-strip { background: var(--parchment); padding: 5rem 6rem; display: grid; grid-template-columns: 1fr 2fr; gap: 5rem; align-items: center; border-bottom: 1px solid rgba(184,134,11,0.15); }
+  .about-strip-label { font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+  .about-strip h2 { font-family: var(--font-display); font-size: 2.6rem; font-weight: 600; color: var(--moss); line-height: 1.2; }
+  .about-strip p { font-family: var(--font-body); font-size: 1.1rem; color: var(--bark-light); line-height: 1.9; margin-bottom: 1.2rem; }
+  .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 1rem; }
+  .stat-item { text-align: center; padding: 1.5rem; border: 1px solid rgba(184,134,11,0.2); border-radius: 4px; }
+  .stat-num { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--gold); display: block; }
+  .stat-label { font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bark-light); margin-top: 0.3rem; }
+
+  /* ── PRODUCTS ── */
+  .products-section { background: var(--warm-white); padding: 6rem; }
+  .section-header { text-align: center; margin-bottom: 4rem; }
+  .section-eyebrow { font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+  .section-title { font-family: var(--font-display); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 600; color: var(--moss); }
+  .section-sub { font-family: var(--font-body); font-size: 1.1rem; color: var(--bark-light); margin-top: 0.8rem; max-width: 520px; margin-left: auto; margin-right: auto; }
+  .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .product-card { background: var(--parchment); border: 1px solid rgba(184,134,11,0.15); border-radius: 6px; overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; }
+  .product-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(58,42,26,0.12); }
+  .product-card-img { background: var(--moss); height: 260px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .product-card-img::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 60px; background: linear-gradient(transparent, rgba(42,61,42,0.3)); }
+  .product-icon { font-size: 3rem; opacity: 0.4; }
+  .product-badge { position: absolute; top: 1rem; left: 1rem; background: var(--gold); color: var(--bark); font-family: var(--font-sans); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.7rem; border-radius: 2px; }
+  .product-card-body { padding: 1.5rem; }
+  .product-scent { font-family: var(--font-sans); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+  .product-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--moss); margin-bottom: 0.5rem; line-height: 1.3; }
+  .product-desc { font-family: var(--font-body); font-size: 0.95rem; color: var(--bark-light); line-height: 1.6; margin-bottom: 1rem; }
+  .product-benefits { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.2rem; }
+  .benefit-tag { font-family: var(--font-sans); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(42,61,42,0.08); color: var(--moss); padding: 0.25rem 0.6rem; border-radius: 2px; }
+  .product-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 1rem; border-top: 1px solid rgba(184,134,11,0.15); }
+  .product-price { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--bark); }
+  .product-size { font-family: var(--font-sans); font-size: 0.68rem; color: var(--bark-light); }
+  .btn-add { font-family: var(--font-sans); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; background: var(--moss); color: var(--cream); padding: 0.5rem 1rem; border: none; border-radius: 2px; cursor: pointer; transition: background 0.2s; }
+  .btn-add:hover { background: var(--moss-mid); }
+
+  /* ── INGREDIENTS ── */
+  .ingredients-section { background: var(--moss); padding: 6rem; }
+  .ingredients-section .section-title { color: var(--cream); }
+  .ingredients-section .section-eyebrow { color: var(--gold-light); }
+  .ingredients-section .section-sub { color: rgba(245,239,224,0.7); }
+  .ingredients-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3.5rem; }
+  .ingredient-card { padding: 2rem; border: 1px solid rgba(212,168,67,0.2); border-radius: 6px; background: rgba(249,244,232,0.04); }
+  .ingredient-icon { font-size: 1.8rem; margin-bottom: 1rem; opacity: 0.8; }
+  .ingredient-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--gold-pale); margin-bottom: 0.5rem; }
+  .ingredient-desc { font-family: var(--font-body); font-size: 0.95rem; color: rgba(245,239,224,0.7); line-height: 1.7; }
+  .clean-badge-row { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 3rem; justify-content: center; }
+  .clean-badge { font-family: var(--font-sans); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.5rem 1.2rem; border: 1px solid rgba(212,168,67,0.4); color: var(--gold-pale); border-radius: 2px; }
+
+  /* ── PRODUCT DETAIL SECTIONS ── */
+  .product-detail { padding: 6rem; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+  .product-detail:nth-child(even) { background: var(--cream); }
+  .product-detail:nth-child(odd) { background: var(--parchment); }
+  .product-detail.reverse { direction: rtl; }
+  .product-detail.reverse > * { direction: ltr; }
+  .detail-visual { background: var(--moss); border-radius: 8px; height: 480px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .detail-visual-bg { position: absolute; inset: 0; opacity: 0.1; font-size: 18rem; display: flex; align-items: center; justify-content: center; }
+  .detail-visual-content { position: relative; z-index: 1; text-align: center; color: var(--cream); padding: 2rem; }
+  .detail-visual-content h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; color: var(--gold-pale); margin-bottom: 0.5rem; }
+  .detail-visual-content p { font-family: var(--font-sans); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245,239,224,0.6); }
+  .detail-visual-badge { position: absolute; bottom: 1.5rem; right: 1.5rem; background: var(--gold); color: var(--bark); font-family: var(--font-sans); font-size: 0.65rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.4rem 0.8rem; border-radius: 2px; }
+  .detail-eyebrow { font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+  .detail-title { font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--moss); line-height: 1.15; margin-bottom: 0.4rem; }
+  .detail-subtitle { font-family: var(--font-display); font-size: 1.1rem; font-style: italic; color: var(--bark-light); margin-bottom: 1.5rem; }
+  .detail-desc { font-family: var(--font-body); font-size: 1.05rem; color: var(--bark-light); line-height: 1.9; margin-bottom: 1.8rem; }
+  .detail-benefits { list-style: none; margin-bottom: 2rem; display: flex; flex-direction: column; gap: 0.7rem; }
+  .detail-benefits li { font-family: var(--font-sans); font-size: 0.82rem; color: var(--bark); display: flex; align-items: flex-start; gap: 0.8rem; }
+  .detail-benefits li::before { content: '✦'; color: var(--gold); font-size: 0.6rem; margin-top: 0.3rem; flex-shrink: 0; }
+  .detail-price-row { display: flex; align-items: center; gap: 1.5rem; }
+  .detail-price { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--bark); }
+  .detail-vol { font-family: var(--font-sans); font-size: 0.75rem; color: var(--bark-light); letter-spacing: 0.06em; }
+
+  /* ── ABOUT PAGE ── */
+  .about-section { background: var(--cream-dark); padding: 7rem 6rem; }
+  .about-grid { display: grid; grid-template-columns: 5fr 4fr; gap: 6rem; align-items: center; }
+  .about-visual { background: var(--moss); border-radius: 8px; height: 540px; display: flex; align-items: center; justify-content: center; }
+  .about-visual-inner { text-align: center; padding: 3rem; }
+  .about-logo-text { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold-pale); margin-bottom: 0.5rem; }
+  .about-est { font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(240,217,138,0.5); margin-bottom: 2rem; }
+  .about-mission { font-family: var(--font-body); font-size: 1rem; font-style: italic; color: rgba(245,239,224,0.8); line-height: 1.8; max-width: 260px; margin: 0 auto; }
+  .about-content h2 { font-family: var(--font-display); font-size: 2.6rem; font-weight: 700; color: var(--moss); line-height: 1.15; margin-bottom: 1.5rem; }
+  .about-content h2 em { font-style: italic; color: var(--gold); }
+  .about-content p { font-family: var(--font-body); font-size: 1.1rem; color: var(--bark-light); line-height: 1.9; margin-bottom: 1.2rem; }
+  .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 2.5rem; }
+  .value-item { padding: 1.2rem; border-left: 3px solid var(--gold); background: rgba(184,134,11,0.05); }
+  .value-title { font-family: var(--font-sans); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--moss); margin-bottom: 0.3rem; }
+  .value-desc { font-family: var(--font-body); font-size: 0.9rem; color: var(--bark-light); line-height: 1.6; }
+
+  /* ── REVIEWS ── */
+  .reviews-section { background: var(--warm-white); padding: 6rem; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
+  .review-card { background: var(--parchment); border: 1px solid rgba(184,134,11,0.15); border-radius: 6px; padding: 2rem; }
+  .review-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 1rem; letter-spacing: 0.1em; }
+  .review-text { font-family: var(--font-body); font-size: 1rem; font-style: italic; color: var(--bark); line-height: 1.8; margin-bottom: 1.5rem; }
+  .review-author { display: flex; align-items: center; gap: 0.8rem; }
+  .reviewer-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--moss); display: flex; align-items: center; justify-content: center; font-family: var(--font-sans); font-size: 0.72rem; font-weight: 600; color: var(--gold-pale); flex-shrink: 0; }
+  .reviewer-name { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 500; color: var(--bark); }
+  .reviewer-product { font-family: var(--font-sans); font-size: 0.68rem; color: var(--bark-light); margin-top: 0.1rem; }
+
+  /* ── FAQ ── */
+  .faq-section { background: var(--cream); padding: 6rem; }
+  .faq-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 5rem; margin-top: 3rem; }
+  .faq-sidebar h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; color: var(--moss); margin-bottom: 1rem; }
+  .faq-sidebar p { font-family: var(--font-body); font-size: 1rem; color: var(--bark-light); line-height: 1.8; margin-bottom: 1.5rem; }
+  .faq-contact { font-family: var(--font-sans); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 0; }
+  .faq-item { border-bottom: 1px solid rgba(184,134,11,0.2); }
+  .faq-question { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; color: var(--bark); padding: 1.4rem 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: color 0.2s; }
+  .faq-question:hover { color: var(--moss); }
+  .faq-toggle { font-size: 1rem; color: var(--gold); flex-shrink: 0; transition: transform 0.2s; }
+  .faq-answer { font-family: var(--font-body); font-size: 1rem; color: var(--bark-light); line-height: 1.8; padding: 0 0 1.4rem; display: none; }
+  .faq-item.open .faq-answer { display: block; }
+  .faq-item.open .faq-toggle { transform: rotate(45deg); }
+
+  /* ── SEO COPY SECTION ── */
+  .seo-section { background: var(--parchment); padding: 5rem 6rem; }
+  .seo-inner { max-width: 800px; margin: 0 auto; }
+  .seo-inner h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 600; color: var(--moss); margin-bottom: 1.2rem; }
+  .seo-inner p { font-family: var(--font-body); font-size: 1rem; color: var(--bark-light); line-height: 1.9; margin-bottom: 1rem; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--bark); padding: 4rem 6rem 2rem; }
+  .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(245,239,224,0.1); }
+  .footer-brand h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--cream); margin-bottom: 0.8rem; }
+  .footer-brand h3 span { color: var(--gold); }
+  .footer-brand p { font-family: var(--font-body); font-size: 0.9rem; color: rgba(245,239,224,0.6); line-height: 1.8; max-width: 280px; }
+  .footer-social { display: flex; gap: 0.8rem; margin-top: 1.5rem; }
+  .social-link { width: 36px; height: 36px; border: 1px solid rgba(245,239,224,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-sans); font-size: 0.65rem; font-weight: 600; color: rgba(245,239,224,0.5); text-decoration: none; transition: all 0.2s; }
+  .social-link:hover { border-color: var(--gold); color: var(--gold); }
+  .footer-col h4 { font-family: var(--font-sans); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1.2rem; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-col a { font-family: var(--font-body); font-size: 0.9rem; color: rgba(245,239,224,0.55); text-decoration: none; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--cream); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; }
+  .footer-bottom p { font-family: var(--font-sans); font-size: 0.7rem; color: rgba(245,239,224,0.3); letter-spacing: 0.06em; }
+  .footer-badges { display: flex; gap: 0.8rem; }
+  .footer-badge { font-family: var(--font-sans); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.7rem; border: 1px solid rgba(245,239,224,0.12); color: rgba(245,239,224,0.3); border-radius: 2px; }
+
+  /* ── PAGE SECTION TITLES ── */
+  .page-section-title { text-align: center; padding: 3rem 6rem 1.5rem; background: var(--moss); }
+  .page-section-title h2 { font-family: var(--font-display); font-size: 2.2rem; font-weight: 600; color: var(--cream); }
+  .page-section-title p { font-family: var(--font-body); font-size: 1rem; color: rgba(245,239,224,0.7); margin-top: 0.5rem; }
+
+  /* Divider leaf */
+  .divider { text-align: center; padding: 1.5rem 0; color: var(--gold); font-size: 1.2rem; letter-spacing: 0.5rem; opacity: 0.6; }
+
+  @media (max-width: 1100px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-visual { min-height: 380px; }
+    .hero-text { padding: 3rem 2rem; }
+    .about-strip, .about-grid, .product-detail, .faq-grid { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 2rem; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); padding: 0; }
+    .products-section, .ingredients-section, .reviews-section, .faq-section, .about-section, .seo-section { padding: 4rem 2rem; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; }
+    footer { padding: 3rem 2rem 2rem; }
+    .ingredients-grid, .reviews-grid, .about-values { grid-template-columns: 1fr; }
+    .about-stats { grid-template-columns: 1fr 1fr 1fr; }
+    nav { padding: 0 1rem; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#" class="nav-logo">She <span>Grow</span> Hair Co.</a>
+  <ul class="nav-links">
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#ingredients">Ingredients</a></li>
+    <li><a href="#about">Our Story</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#products" class="nav-cart">Shop Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Clean Botanical Hair Care · Est. 2020</div>
+    <h1>Nourish.<br>Strengthen.<em>Grow.</em></h1>
+    <p class="hero-sub">Real ingredients. Real results. Hair care crafted for women who deserve to thrive — from root to tip.</p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn-primary">Shop the Collection</a>
+      <a href="#about" class="btn-outline">Our Story</a>
+    </div>
+    <div class="hero-trust">
+      <span class="trust-item"><span class="trust-dot"></span>Sulfate-Free</span>
+      <span class="trust-item"><span class="trust-dot"></span>No Parabens</span>
+      <span class="trust-item"><span class="trust-dot"></span>Clean Botanicals</span>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-visual-inner">
+      <div class="hero-brand-mark">SGH</div>
+      <div class="hero-product-stack">
+        <div class="hero-product-card">
+          <h3>Intensive Follicle Repair Oil</h3>
+          <p>Alopecia Support · 8 fl oz</p>
+        </div>
+        <div class="hero-product-card">
+          <h3>Moisturizing Shampoo</h3>
+          <p>Scalp Hydration · Cherry Scent</p>
+        </div>
+        <div class="hero-product-card">
+          <h3>Moisturizing Conditioner</h3>
+          <p>Biotin Infused · Hydrate & Nourish</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Clean Ingredients <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Sulfates <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Parabens <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Silicones <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Color Safe <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Natural Botanicals <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Real Results <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Real Confidence <span class="marquee-sep">✦</span></span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">Clean Ingredients <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Sulfates <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Parabens <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">No Silicones <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Color Safe <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Natural Botanicals <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Real Results <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Real Confidence <span class="marquee-sep">✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT STRIP -->
+<section class="about-strip">
+  <div>
+    <div class="about-strip-label">Why She Grow</div>
+    <h2>Hair care that honors your roots.</h2>
+  </div>
+  <div>
+    <p>She Grow Hair Co. was born from a deeply personal place — the belief that every woman deserves to see her hair thriving. We combine time-honored botanical wisdom with modern hair science to create formulas that actually work, without compromise on what goes on your body.</p>
+    <div class="about-stats">
+      <div class="stat-item"><span class="stat-num">100%</span><div class="stat-label">Clean Formulas</div></div>
+      <div class="stat-item"><span class="stat-num">0</span><div class="stat-label">Harsh Chemicals</div></div>
+      <div class="stat-item"><span class="stat-num">Est.</span><div class="stat-label">2020 · Woman-Founded</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP / PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="section-header">
+    <div class="section-eyebrow">The Collection</div>
+    <h2 class="section-title">Every Product. One Purpose.</h2>
+    <p class="section-sub">Clean, botanical formulas designed to nourish your scalp and help your hair grow the way it was always meant to.</p>
+  </div>
+  <div class="products-grid">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="product-card-img" style="background: linear-gradient(135deg, #2A3D2A, #3D5C30);">
+        <span class="product-icon">🌿</span>
+        <div class="product-badge">Best Seller</div>
+      </div>
+      <div class="product-card-body">
+        <div class="product-scent">✦ Alopecia Support</div>
+        <div class="product-name">Intensive Follicle Repair Oil</div>
+        <p class="product-desc">A targeted scalp oil formulated to revive dormant follicles, restore moisture, and promote healthy growth from within.</p>
+        <div class="product-benefits">
+          <span class="benefit-tag">Promotes Growth</span>
+          <span class="benefit-tag">Strengthens Roots</span>
+          <span class="benefit-tag">Scalp Nourishment</span>
+        </div>
+        <div class="product-footer">
+          <div>
+            <div class="product-price">$28.00</div>
+            <div class="product-size">8 fl oz · 237 ml</div>
+          </div>
+          <button class="btn-add">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="product-card-img" style="background: linear-gradient(135deg, #5C3D22, #8B4513);">
+        <span class="product-icon">🍒</span>
+        <div class="product-badge">Cherry Scent</div>
+      </div>
+      <div class="product-card-body">
+        <div class="product-scent">✦ Hydrate & Nourish</div>
+        <div class="product-name">Cherry Detox Moisturizing Shampoo</div>
+        <p class="product-desc">Gently cleanses without stripping, infused with cherry-scented botanicals and natural oils that hydrate, soften, and promote a healthy scalp.</p>
+        <div class="product-benefits">
+          <span class="benefit-tag">Hydrates & Softens</span>
+          <span class="benefit-tag">Gentle Cleanse</span>
+          <span class="benefit-tag">Stronger Hair</span>
+        </div>
+        <div class="product-footer">
+          <div>
+            <div class="product-price">$22.00</div>
+            <div class="product-size">8 fl oz · 237 ml</div>
+          </div>
+          <button class="btn-add">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="product-card-img" style="background: linear-gradient(135deg, #3B2A1A, #5C3D22);">
+        <span class="product-icon">💧</span>
+        <div class="product-badge">Scalp Hydration</div>
+      </div>
+      <div class="product-card-body">
+        <div class="product-scent">✦ Clean Formula</div>
+        <div class="product-name">Moisturizing Shampoo</div>
+        <p class="product-desc">Deep hydration meets gentle cleansing. Sulfate-free and color-safe, this shampoo balances moisture, soothes the scalp, and builds stronger hair over time.</p>
+        <div class="product-benefits">
+          <span class="benefit-tag">No Sulfates</span>
+          <span class="benefit-tag">Color Safe</span>
+          <span class="benefit-tag">Scalp Balance</span>
+        </div>
+        <div class="product-footer">
+          <div>
+            <div class="product-price">$22.00</div>
+            <div class="product-size">8 fl oz · 237 ml</div>
+          </div>
+          <button class="btn-add">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="product-card-img" style="background: linear-gradient(135deg, #2A3D2A, #B8860B);">
+        <span class="product-icon">🌱</span>
+        <div class="product-badge">Biotin Infused</div>
+      </div>
+      <div class="product-card-body">
+        <div class="product-scent">✦ Hydrate & Nourish</div>
+        <div class="product-name">Moisturizing Conditioner</div>
+        <p class="product-desc">Biotin-rich, deeply moisturizing conditioner that detangles, restores softness, reduces breakage, and supports long-term hair strength.</p>
+        <div class="product-benefits">
+          <span class="benefit-tag">Biotin Formula</span>
+          <span class="benefit-tag">Detangles</span>
+          <span class="benefit-tag">Reduces Breakage</span>
+        </div>
+        <div class="product-footer">
+          <div>
+            <div class="product-price">$24.00</div>
+            <div class="product-size">8 fl oz · 237 ml</div>
+          </div>
+          <button class="btn-add">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients-section" id="ingredients">
+  <div class="section-header">
+    <div class="section-eyebrow" style="color:var(--gold-light);">What Goes In</div>
+    <h2 class="section-title" style="color:var(--cream);">Clean Ingredients. Luxury You Can Feel.</h2>
+    <p class="section-sub" style="color:rgba(245,239,224,0.65);">No fillers. No shortcuts. Every ingredient serves a purpose — your hair's health.</p>
+  </div>
+  <div class="ingredients-grid">
+    <div class="ingredient-card">
+      <div class="ingredient-icon">🌿</div>
+      <div class="ingredient-name">Nourishing Botanicals</div>
+      <p class="ingredient-desc">Hand-selected plant extracts that work in harmony with your hair's natural structure, feeding the follicle and supporting healthy growth cycles.</p>
+    </div>
+    <div class="ingredient-card">
+      <div class="ingredient-icon">💊</div>
+      <div class="ingredient-name">Biotin Complex</div>
+      <p class="ingredient-desc">Vitamin B7 infused into our conditioner to visibly strengthen hair strands from root to tip, reducing breakage and encouraging thicker, fuller-looking hair.</p>
+    </div>
+    <div class="ingredient-card">
+      <div class="ingredient-icon">🫒</div>
+      <div class="ingredient-name">Natural Oils Blend</div>
+      <p class="ingredient-desc">Rich, cold-pressed natural oils that penetrate the hair shaft to restore deep moisture, add shine, and protect against environmental damage.</p>
+    </div>
+    <div class="ingredient-card">
+      <div class="ingredient-icon">🍒</div>
+      <div class="ingredient-name">Cherry Extract</div>
+      <p class="ingredient-desc">Antioxidant-rich cherry extract in our Cherry Detox Shampoo gently purifies the scalp while delivering vitamins that support a vibrant, healthy hair environment.</p>
+    </div>
+    <div class="ingredient-card">
+      <div class="ingredient-icon">🌱</div>
+      <div class="ingredient-name">Scalp-Soothing Actives</div>
+      <p class="ingredient-desc">Targeted actives in our Follicle Repair Oil calm irritation, stimulate circulation, and create the ideal scalp environment for regrowth and renewal.</p>
+    </div>
+    <div class="ingredient-card">
+      <div class="ingredient-icon">💧</div>
+      <div class="ingredient-name">Deep Moisture Matrix</div>
+      <p class="ingredient-desc">A blend of humectants and emollients that draw moisture in and lock it there — leaving hair soft, manageable, and frizz-free without heaviness.</p>
+    </div>
+  </div>
+  <div class="clean-badge-row">
+    <div class="clean-badge">No Sulfates</div>
+    <div class="clean-badge">No Parabens</div>
+    <div class="clean-badge">No Silicones</div>
+    <div class="clean-badge">No Mineral Oil</div>
+    <div class="clean-badge">Color Safe</div>
+    <div class="clean-badge">Woman-Founded</div>
+    <div class="clean-badge">Clean Beauty</div>
+  </div>
+</section>
+
+<!-- PRODUCT DETAIL: FOLLICLE OIL -->
+<section class="product-detail">
+  <div class="detail-visual">
+    <div class="detail-visual-bg">🌿</div>
+    <div class="detail-visual-content">
+      <h3>Intensive Follicle Repair Oil</h3>
+      <p>Alopecia Support Formula</p>
+    </div>
+    <div class="detail-visual-badge">Best Seller</div>
+  </div>
+  <div>
+    <div class="detail-eyebrow">Targeted Scalp Treatment</div>
+    <h2 class="detail-title">Intensive Follicle Repair Oil</h2>
+    <div class="detail-subtitle">(Alopecia Support) — 8 fl oz</div>
+    <p class="detail-desc">Your scalp deserves better. Formulated for women experiencing thinning, hair loss, or alopecia, this intensely nourishing scalp oil combines powerful botanicals and natural actives to revive follicles, restore the scalp's moisture balance, and lay the groundwork for visible, lasting growth. Apply directly to the scalp 2–3 times per week and feel the difference from the very first use.</p>
+    <ul class="detail-benefits">
+      <li>Promotes hair growth by activating and nourishing dormant follicles</li>
+      <li>Strengthens roots and reduces shedding at the scalp level</li>
+      <li>Deeply restores scalp moisture to reverse dryness and flaking</li>
+      <li>Nourishes the scalp with concentrated botanical actives</li>
+      <li>Lightweight formula absorbs quickly without residue</li>
+    </ul>
+    <div class="detail-price-row">
+      <div>
+        <div class="detail-price">$28.00</div>
+        <div class="detail-vol">8 fl oz · 237 ml</div>
+      </div>
+      <button class="btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT DETAIL: CHERRY SHAMPOO -->
+<section class="product-detail reverse">
+  <div>
+    <div class="detail-eyebrow">Cherry Scented · Hydrate & Nourish</div>
+    <h2 class="detail-title">Cherry Detox Moisturizing Shampoo</h2>
+    <div class="detail-subtitle">Fresh Cherry Scent — 8 fl oz</div>
+    <p class="detail-desc">Where cleansing meets indulgence. Infused with cherry extract and nourishing botanicals, this moisturizing shampoo gently purifies without stripping your hair of the moisture it needs. The result: a refreshed scalp, softer strands, and a truly luxurious wash-day experience that smells as good as it works.</p>
+    <ul class="detail-benefits">
+      <li>Hydrates and softens dry, brittle hair from the first wash</li>
+      <li>Gently cleanses the scalp without disrupting natural oil balance</li>
+      <li>Cherry extract delivers antioxidants that support a healthy scalp environment</li>
+      <li>Supports stronger, healthier hair growth over time</li>
+      <li>Free of sulfates, parabens, silicones, and mineral oil</li>
+    </ul>
+    <div class="detail-price-row">
+      <div>
+        <div class="detail-price">$22.00</div>
+        <div class="detail-vol">8 fl oz · 237 ml</div>
+      </div>
+      <button class="btn-primary">Add to Cart</button>
+    </div>
+  </div>
+  <div class="detail-visual" style="background: linear-gradient(135deg, #5C3D22, #8B4513);">
+    <div class="detail-visual-bg">🍒</div>
+    <div class="detail-visual-content">
+      <h3>Cherry Detox Shampoo</h3>
+      <p>Cleanse. Nourish. Thrive.</p>
+    </div>
+    <div class="detail-visual-badge">Cherry Scent</div>
+  </div>
+</section>
+
+<!-- PRODUCT DETAIL: MOISTURIZING SHAMPOO -->
+<section class="product-detail">
+  <div class="detail-visual" style="background: linear-gradient(135deg, #3B2A1A, #5C3D22);">
+    <div class="detail-visual-bg">💧</div>
+    <div class="detail-visual-content">
+      <h3>Moisturizing Shampoo</h3>
+      <p>Scalp Hydration Formula</p>
+    </div>
+    <div class="detail-visual-badge">Sulfate-Free</div>
+  </div>
+  <div>
+    <div class="detail-eyebrow">Scalp Hydration · Clean Formula</div>
+    <h2 class="detail-title">Moisturizing Shampoo</h2>
+    <div class="detail-subtitle">(Scalp Hydration) — 8 fl oz</div>
+    <p class="detail-desc">Gently cleanses. Deeply hydrates. This is the shampoo your scalp has been waiting for. Crafted for those who struggle with dryness, itchiness, or dull hair, our Moisturizing Shampoo balances the scalp's moisture levels while removing buildup — leaving hair refreshed, soft, and ready to grow. Suitable for color-treated hair.</p>
+    <ul class="detail-benefits">
+      <li>Gently cleanses without stripping natural oils or drying the scalp</li>
+      <li>Hydrates and nourishes dry, thirsty hair from root to tip</li>
+      <li>Supports healthy hair growth in a well-moisturized scalp environment</li>
+      <li>Balances moisture levels and improves softness with every wash</li>
+      <li>Sulfate-free, paraben-free, silicone-free, and color-safe</li>
+    </ul>
+    <div class="detail-price-row">
+      <div>
+        <div class="detail-price">$22.00</div>
+        <div class="detail-vol">8 fl oz · 237 ml</div>
+      </div>
+      <button class="btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT DETAIL: CONDITIONER -->
+<section class="product-detail reverse">
+  <div>
+    <div class="detail-eyebrow">Biotin Infused · Hydrate & Nourish</div>
+    <h2 class="detail-title">Moisturizing Conditioner</h2>
+    <div class="detail-subtitle">(Biotin Conditioner) — 8 fl oz</div>
+    <p class="detail-desc">Deep moisture meets strength. Our Biotin Moisturizing Conditioner is enriched with natural botanicals, nourishing oils, and biotin to deliver a truly transformative conditioning experience. Detangles effortlessly, restores silkiness, reduces breakage, and over time helps your hair become visibly thicker, stronger, and healthier. For intensive treatment, leave on 10–30 minutes with heat.</p>
+    <ul class="detail-benefits">
+      <li>Biotin (Vitamin B7) infused to support stronger, thicker-looking hair</li>
+      <li>Deeply hydrates and nourishes dry, damaged, or color-treated hair</li>
+      <li>Detangles and dramatically improves manageability after every use</li>
+      <li>Strengthens strands and reduces breakage and split ends</li>
+      <li>Can be used as an intensive deep conditioning mask with heat</li>
+    </ul>
+    <div class="detail-price-row">
+      <div>
+        <div class="detail-price">$24.00</div>
+        <div class="detail-vol">8 fl oz · 237 ml</div>
+      </div>
+      <button class="btn-primary">Add to Cart</button>
+    </div>
+  </div>
+  <div class="detail-visual" style="background: linear-gradient(135deg, #2A3D2A, #B8860B);">
+    <div class="detail-visual-bg">🌱</div>
+    <div class="detail-visual-content">
+      <h3>Moisturizing Conditioner</h3>
+      <p>Nourish. Strengthen. Grow.</p>
+    </div>
+    <div class="detail-visual-badge">Biotin Infused</div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="section-header">
+    <div class="section-eyebrow">Real Results</div>
+    <h2 class="section-title">She Grew. You Can Too.</h2>
+    <p class="section-sub">Join thousands of women on their growth journey.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I've been using the Follicle Repair Oil for 8 weeks and the difference in my hairline is unreal. I was dealing with alopecia and honestly losing hope — this oil gave it back to me."</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">TM</div>
+        <div>
+          <div class="reviewer-name">Tamara M.</div>
+          <div class="reviewer-product">Intensive Follicle Repair Oil</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The Cherry Detox Shampoo smells absolutely divine and my scalp feels so clean without that tight, stripped feeling I get from other shampoos. My hair is actually soft after washing!"</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">JR</div>
+        <div>
+          <div class="reviewer-name">Jade R.</div>
+          <div class="reviewer-product">Cherry Detox Shampoo</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I use the conditioner as a deep treatment every wash day and my breakage has basically stopped. My ends look healthier than they have in years. She Grow is the real deal."</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">DW</div>
+        <div>
+          <div class="reviewer-name">Destiny W.</div>
+          <div class="reviewer-product">Moisturizing Conditioner</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I switched to She Grow's full routine — shampoo, conditioner, and the oil — and my hair has never looked or felt this good. Clean ingredients you can actually trust."</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">KL</div>
+        <div>
+          <div class="reviewer-name">Kezia L.</div>
+          <div class="reviewer-product">Full Routine Bundle</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I was skeptical at first but the Moisturizing Shampoo completely transformed my wash days. My scalp is no longer itchy and my hair just feels alive. Worth every penny."</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">NB</div>
+        <div>
+          <div class="reviewer-name">Nia B.</div>
+          <div class="reviewer-product">Moisturizing Shampoo</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"As someone with natural 4C hair, finding products that actually hydrate without buildup felt impossible. She Grow changed that. My curls are popping and my scalp is happy."</p>
+      <div class="review-author">
+        <div class="reviewer-avatar">AG</div>
+        <div>
+          <div class="reviewer-name">Amara G.</div>
+          <div class="reviewer-product">Moisturizing Conditioner</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PAGE -->
+<section class="about-section" id="about">
+  <div class="section-header" style="margin-bottom:3rem;">
+    <div class="section-eyebrow">Our Story</div>
+    <h2 class="section-title">She Grow Hair Co.</h2>
+  </div>
+  <div class="about-grid">
+    <div>
+      <div class="about-content">
+        <h2>Founded on faith,<br><em>rooted in purpose.</em></h2>
+        <p>She Grow Hair Co. was founded in 2020 with a mission as personal as it is powerful. After experiencing hair loss firsthand and struggling to find clean, effective products that spoke to her experience, our founder decided to create them herself. What started as a personal remedy became a growing community of women reclaiming their confidence through their crowns.</p>
+        <p>Every formula we craft is built on the principle that your hair and scalp deserve only the best — no harmful fillers, no empty promises, no compromise. We believe that beautiful hair starts with a healthy foundation, and that foundation starts with what you put in your products.</p>
+        <p>We are a woman-founded, Black-owned brand committed to creating luxury hair care that is as clean as it is effective. When you choose She Grow, you're not just buying a product — you're joining a movement.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-title">Clean Always</div>
+            <div class="value-desc">Every formula is free of sulfates, parabens, silicones, and mineral oil — no exceptions.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-title">Real Ingredients</div>
+            <div class="value-desc">Botanicals, natural oils, and actives that are selected for their proven efficacy.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-title">Community First</div>
+            <div class="value-desc">Built for women by a woman who knows the journey. Your growth story matters to us.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-title">Luxury Accessible</div>
+            <div class="value-desc">Premium botanicals and results-driven formulas at prices that respect your budget.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="about-visual-inner">
+        <div class="about-logo-text">She Grow<br>Hair Co.</div>
+        <div class="about-est">Est. 2020 · Woman-Founded</div>
+        <p class="about-mission">"Your scalp deserves better. Your hair deserves to grow. We exist to make both possible — with clean ingredients and real love."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="section-header">
+    <div class="section-eyebrow">Get Answers</div>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-grid">
+    <div class="faq-sidebar">
+      <h3>Still have questions?</h3>
+      <p>We're here for you. Reach out to our team and we'll respond within 24 hours — because your hair journey matters to us.</p>
+      <a href="mailto:hello@shegrowhaico.com" class="faq-contact">Contact Us →</a>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-question" onclick="toggleFaq(this)">Are She Grow products safe for color-treated hair? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Yes! All She Grow Hair Co. products are formulated to be color-safe. Our sulfate-free shampoos are gentle enough to preserve color without stripping it, while our conditioners help maintain vibrancy and moisture in color-treated strands.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What hair types are your products designed for? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Our products were crafted with textured, coily, curly, and natural hair in mind — but they are beneficial for all hair types. Whether you have type 2, 3, or 4 hair, our formulas are designed to hydrate, strengthen, and support healthy growth across the spectrum.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">How often should I use the Intensive Follicle Repair Oil? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">We recommend applying the Follicle Repair Oil directly to the scalp 2–3 times per week for best results. Part your hair into sections, apply a small amount to the scalp, and gently massage in for 3–5 minutes to encourage circulation and absorption. You can leave it in overnight for a deeper treatment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Can I use the conditioner as a deep treatment? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Absolutely. Our Moisturizing Conditioner doubles as an intensive moisture treatment. Apply generously to clean, damp hair, cover with a plastic cap, and leave on for 10–30 minutes — with heat for maximum penetration if your hair is extremely dry or damaged. Rinse thoroughly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Are your products free of sulfates, parabens, and silicones? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Yes — always. She Grow Hair Co. formulas contain no sulfates, no parabens, no silicones, and no mineral oil. We believe in clean beauty that doesn't compromise on performance. Every product in our collection is crafted with intentional, effective, safe ingredients.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">How long before I see results from the Follicle Repair Oil? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Consistency is key. Many customers notice improvements in scalp health, moisture, and reduced shedding within 2–4 weeks of consistent use. Visible regrowth and stronger hair typically becomes more apparent at the 6–12 week mark. Hair growth is a journey, and we're with you every step of the way.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Do you ship internationally? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">We currently ship within the United States with free shipping on orders over $40. International shipping is something we're actively working toward — sign up for our email list to be the first to know when we expand.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What is your return policy? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Your satisfaction is our priority. If you're not happy with your purchase for any reason, contact us within 30 days of delivery and we'll make it right — whether that's a replacement, store credit, or a full refund for unopened products.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Are She Grow products cruelty-free? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Yes. She Grow Hair Co. is committed to cruelty-free practices. Our products are never tested on animals, and we are dedicated to ethical, responsible beauty from sourcing to production.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEO COPY -->
+<section class="seo-section">
+  <div class="seo-inner">
+    <h2>Natural Hair Care Rooted in Real Results</h2>
+    <p>She Grow Hair Co. is a clean, botanical hair care brand founded in 2020 for women who want real results without compromising on what goes on their bodies. Our collection of sulfate-free shampoos, moisturizing conditioners, and intensive scalp treatments is formulated with natural botanicals, nourishing oils, and biotin to support healthy hair growth, deep hydration, and lasting strength.</p>
+    <p>Whether you're looking for an alopecia-supportive scalp oil, a gentle shampoo for color-treated hair, or a biotin conditioner to reduce breakage — every She Grow formula is built on the same foundation: clean ingredients, real results, and real confidence.</p>
+    <p>Sulfate-free. Paraben-free. Silicone-free. Color-safe. Made with love for healthy hair. Join the growth journey at She Grow Hair Co. and discover what your hair is capable of when it gets exactly what it needs.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h3>She <span>Grow</span> Hair Co.</h3>
+      <p>Clean botanical hair care for women who want real results. Nourish your scalp, strengthen your roots, and grow the hair you were always meant to have.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link">IG</a>
+        <a href="#" class="social-link">TK</a>
+        <a href="#" class="social-link">FB</a>
+        <a href="#" class="social-link">YT</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">All Products</a></li>
+        <li><a href="#">Follicle Repair Oil</a></li>
+        <li><a href="#">Cherry Detox Shampoo</a></li>
+        <li><a href="#">Moisturizing Shampoo</a></li>
+        <li><a href="#">Moisturizing Conditioner</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Ingredients</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 She Grow Hair Co. All rights reserved.</p>
+    <div class="footer-badges">
+      <span class="footer-badge">Woman-Founded</span>
+      <span class="footer-badge">Clean Beauty</span>
+      <span class="footer-badge">Cruelty-Free</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Smooth reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.product-card, .ingredient-card, .review-card, .stat-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
