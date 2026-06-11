@@ -1,0 +1,23 @@
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "settings": [
+    {
+      "type": "text",
+      "id": "announcement_text",
+      "label": "Announcement Text",
+      "default": "Free shipping on orders over $45 · Clean Ingredients. Luxury You Can Feel. · Est. 2020"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#B8944A"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="announcement" style="background-color: {{ section.settings.bg_color }};">
+  {{ section.settings.announcement_text }}
+</div>

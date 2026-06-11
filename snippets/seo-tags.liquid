@@ -1,0 +1,14 @@
+{% if template == 'index' %}
+  <meta name="description" content="She Grow Hair Co. offers luxury, clean-ingredient hair care for women of color. Shop our Intensive Follicle Repair Oil, Moisturizing Shampoo, Conditioner, and Cherry Detox line.">
+  <meta name="keywords" content="natural hair care, alopecia support, hair growth oil, moisturizing shampoo, black women hair care, clean ingredients, sulfate free">
+{% elsif template == 'product' %}
+  <meta name="description" content="{{ product.description | strip_html | truncatewords: 20 }}">
+{% elsif template == 'collection' %}
+  <meta name="description" content="{{ collection.description | strip_html | truncatewords: 20 }}">
+{% endif %}
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<link rel="canonical" href="{{ canonical_url }}">

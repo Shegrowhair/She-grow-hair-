@@ -1,0 +1,55 @@
+[
+  {
+    "name": "theme_info",
+    "theme": {
+      "name": "She Grow Hair Co.",
+      "id": 12345
+    }
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_cream",
+        "label": "Cream",
+        "default": "#F5EFE3"
+      },
+      {
+        "type": "color",
+        "id": "color_forest",
+        "label": "Forest Green",
+        "default": "#2C4A2E"
+      },
+      {
+        "type": "color",
+        "id": "color_gold",
+        "label": "Gold",
+        "default": "#B8944A"
+      },
+      {
+        "type": "color",
+        "id": "color_cherry",
+        "label": "Cherry Red",
+        "default": "#8B1A1A"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "font_heading",
+        "label": "Heading Font",
+        "default": "cormorant_garamond_n3"
+      },
+      {
+        "type": "font_picker",
+        "id": "font_body",
+        "label": "Body Font",
+        "default": "jost_n5"
+      }
+    ]
+  }
+]

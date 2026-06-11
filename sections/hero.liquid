@@ -1,0 +1,47 @@
+{% schema %}
+{
+  "name": "Hero Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "Est. 2020 · Clean Haircare"
+    },
+    {
+      "type": "textarea",
+      "id": "headline",
+      "label": "Headline",
+      "default": "Nourish. Strengthen. Grow."
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Luxury botanical haircare rooted in nature — crafted for women who deserve more than promises."
+    }
+  ]
+}
+{% endschema %}
+
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">{{ section.settings.eyebrow }}</div>
+    <h1 class="hero-headline">{{ section.settings.headline }}</h1>
+    <p class="hero-sub">{{ section.settings.subheading }}</p>
+    <div class="hero-cta-row">
+      <a href="/collections/all" class="btn-primary">Shop the Collection</a>
+      <a href="/pages/about" class="btn-outline">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-visual">
+      <div class="product-showcase">
+        <div class="product-showcase-icon">🌿</div>
+        <h3>Intensive Follicle Repair Oil</h3>
+        <p>Alopecia Support · 8 FL OZ</p>
+        <div class="price">$34.99</div>
+      </div>
+    </div>
+  </div>
+</div>

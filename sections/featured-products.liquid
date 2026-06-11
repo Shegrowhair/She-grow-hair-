@@ -1,0 +1,34 @@
+{% schema %}
+{
+  "name": "Featured Products"
+}
+{% endschema %}
+
+<section class="products-section">
+  <p class="section-eyebrow">The Collection</p>
+  <h2 class="section-title">Rooted in Nature, Made for You</h2>
+  <div class="products-grid">
+    {% for product in shop.products limit: 4 %}
+      <div class="product-card">
+        <div class="product-card-img">
+          {% if product.featured_image %}
+            <img src="{{ product.featured_image | image_url: width: 300 }}" alt="{{ product.title }}">
+          {% else %}
+            🌿
+          {% endif %}
+        </div>
+        <div class="product-card-body">
+          <h3>{{ product.title }}</h3>
+          <p>{{ product.description | strip_html | truncatewords: 15 }}</p>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-price">{{ product.price | money }}</span>
+          <form method="post" action="/cart/add">
+            <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+            <button type="submit" class="btn-add">Add to Cart</button>
+          </form>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>

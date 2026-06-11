@@ -1,0 +1,24 @@
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "logo_text",
+      "label": "Logo Text",
+      "default": "She Grow Hair Co."
+    }
+  ]
+}
+{% endschema %}
+
+<nav class="header-nav">
+  <div class="nav-logo">{{ section.settings.logo_text }}</div>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/collections/all">Shop</a></li>
+    <li><a href="/pages/about">Our Story</a></li>
+    <li><a href="/pages/faq">FAQ</a></li>
+  </ul>
+  <a href="/cart" class="nav-cart">Cart ({{ cart.item_count }})</a>
+</nav>
